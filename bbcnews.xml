@@ -51,16 +51,10 @@
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
-  <programme start="20261128110000 +0000" stop="20261128113000 +0000" channel="BBCNews.uk">
+  <programme start="20261128110000 +0000" stop="20261128120000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261128113000 +0000" stop="20261128120000 +0000" channel="BBCNews.uk">
-    <title lang="en">The Firing Line</title>
-    <sub-title lang="en">2026</sub-title>
-    <desc lang="en">Celebrating courageous journalism, John Simpson profiles Rory Peck Award winners.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pnnj2t.jpg" />
   </programme>
   <programme start="20261128120000 +0000" stop="20261128123000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
@@ -72,16 +66,10 @@
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
-  <programme start="20261128130000 +0000" stop="20261128133000 +0000" channel="BBCNews.uk">
+  <programme start="20261128130000 +0000" stop="20261128140000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261128133000 +0000" stop="20261128140000 +0000" channel="BBCNews.uk">
-    <title lang="en">AI Decoded</title>
-    <sub-title lang="en">Should a machine ever decide who dies?</sub-title>
-    <desc lang="en">In AI-powered warfare, is meaningful human control is already being lost?</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0l50q1s.jpg" />
   </programme>
   <programme start="20261128140000 +0000" stop="20261128143000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
@@ -152,7 +140,8 @@
   </programme>
   <programme start="20261128203000 +0000" stop="20261128210000 +0000" channel="BBCNews.uk">
     <title lang="en">Newscast</title>
-    <desc lang="en">Lighthearted discussion of the day's news.</desc>
+    <sub-title lang="en">How Vulnerable Are We to Cyber Attacks?</sub-title>
+    <desc lang="en">Pensions and benefits services are still down after ‘cyber incident’ at DWP.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0p86f7y.png" />
   </programme>
   <programme start="20261128210000 +0000" stop="20261128220000 +0000" channel="BBCNews.uk">
