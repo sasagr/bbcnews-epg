@@ -36,8 +36,9 @@
   </programme>
   <programme start="20261129090000 +0000" stop="20261129100000 +0000" channel="BBCNews.uk">
     <title lang="en">Sunday with Laura Kuenssberg</title>
-    <desc lang="en">Laura Kuenssberg talks to those making the news, inside and outside politics.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pkhpr5.jpg" />
+    <sub-title lang="en">Schools, AI and Energy Prices</sub-title>
+    <desc lang="en">Laura Kuenssberg talks to Lucy Powell, Chris Philp, Fatih Birol and Rosie O'Donnell.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pqhr9z.jpg" />
   </programme>
   <programme start="20261129100000 +0000" stop="20261129103000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
@@ -144,9 +145,9 @@
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261129203000 +0000" stop="20261129210000 +0000" channel="BBCNews.uk">
-    <title lang="en">Newscast</title>
-    <desc lang="en">Lighthearted discussion of the day's news.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0p86f7y.png" />
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261129210000 +0000" stop="20261129220000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
