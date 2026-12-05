@@ -99,15 +99,10 @@
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
-  <programme start="20261205153000 +0000" stop="20261205154500 +0000" channel="BBCNews.uk">
+  <programme start="20261205153000 +0000" stop="20261205160000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261205154500 +0000" stop="20261205160000 +0000" channel="BBCNews.uk">
-    <title lang="en">Newswatch</title>
-    <desc lang="en">Did BBC News give too much airtime this week to Huw Edwards and the programme about him?</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0m8r0tr.jpg" />
   </programme>
   <programme start="20261205160000 +0000" stop="20261205163000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
@@ -151,9 +146,9 @@
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261205203000 +0000" stop="20261205210000 +0000" channel="BBCNews.uk">
-    <title lang="en">Newscast</title>
-    <desc lang="en">Lighthearted discussion of the day's news.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0p86f7y.png" />
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261205210000 +0000" stop="20261205220000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
@@ -382,8 +377,9 @@
   </programme>
   <programme start="20261206203000 +0000" stop="20261206210000 +0000" channel="BBCNews.uk">
     <title lang="en">Newscast</title>
-    <desc lang="en">Lighthearted discussion of the day's news.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0p86f7y.png" />
+    <sub-title lang="en">Is this Andy Burnham’s first week of wobble?</sub-title>
+    <desc lang="en">The PM likes being popular, but can he take decisions that make the public feel bad?</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0prph4l.jpg" />
   </programme>
   <programme start="20261206210000 +0000" stop="20261206220000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
