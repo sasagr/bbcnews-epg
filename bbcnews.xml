@@ -36,8 +36,9 @@
   </programme>
   <programme start="20261206090000 +0000" stop="20261206100000 +0000" channel="BBCNews.uk">
     <title lang="en">Sunday with Laura Kuenssberg</title>
-    <desc lang="en">Laura Kuenssberg talks to those making the news, inside and outside politics.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pkhpr5.jpg" />
+    <sub-title lang="en">The threat of AI and the future of the BBC</sub-title>
+    <desc lang="en">Guests include Jonathan Reynolds MP, Robert Jenrick MP, Richard Horne and Jaan Tallinn.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0prslcc.jpg" />
   </programme>
   <programme start="20261206100000 +0000" stop="20261206103000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
@@ -144,10 +145,9 @@
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261206203000 +0000" stop="20261206210000 +0000" channel="BBCNews.uk">
-    <title lang="en">Newscast</title>
-    <sub-title lang="en">Is this Andy Burnham’s first week of wobble?</sub-title>
-    <desc lang="en">The PM likes being popular, but can he take decisions that make the public feel bad?</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0prph4l.jpg" />
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261206210000 +0000" stop="20261206220000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
