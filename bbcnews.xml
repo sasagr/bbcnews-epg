@@ -104,9 +104,9 @@
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fpbn2v.jpg" />
   </programme>
   <programme start="20261208153000 +0000" stop="20261208160000 +0000" channel="BBCNews.uk">
-    <title lang="en">Verified Live</title>
-    <desc lang="en">Matthew Amroliwala presents all the latest global and UK news, live from London.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fpbn2v.jpg" />
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261208160000 +0000" stop="20261208163000 +0000" channel="BBCNews.uk">
     <title lang="en">Verified Live</title>
@@ -236,7 +236,8 @@
   </programme>
   <programme start="20261209034500 +0000" stop="20261209040000 +0000" channel="BBCNews.uk">
     <title lang="en">Asia Specific</title>
-    <desc lang="en">Insights and conversations on the stories shaping Asia Pacific. Hosted by Mariko Oi.</desc>
+    <sub-title lang="en">A Philanthropist’s Take on Asia’s Problem With Climate Change</sub-title>
+    <desc lang="en">How do you get people in Asia to care about climate change? Hosted by Mariko Oi.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0n24m0y.jpg" />
   </programme>
   <programme start="20261209040000 +0000" stop="20261209043000 +0000" channel="BBCNews.uk">
@@ -251,7 +252,8 @@
   </programme>
   <programme start="20261209044500 +0000" stop="20261209050000 +0000" channel="BBCNews.uk">
     <title lang="en">Asia Specific</title>
-    <desc lang="en">Insights and conversations on the stories shaping Asia Pacific. Hosted by Mariko Oi.</desc>
+    <sub-title lang="en">A Philanthropist’s Take on Asia’s Problem With Climate Change</sub-title>
+    <desc lang="en">How do you get people in Asia to care about climate change? Hosted by Mariko Oi.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0n24m0y.jpg" />
   </programme>
   <programme start="20261209050000 +0000" stop="20261209053000 +0000" channel="BBCNews.uk">
@@ -1019,7 +1021,7 @@
   </programme>
   <programme start="20261212053000 +0000" stop="20261212060000 +0000" channel="BBCNews.uk">
     <title lang="en">The Interview: Navi Pillay</title>
-    <desc lang="en">Lucy Hockings speaks to Navi Pillay, winner of the Nobel Peace Prize.</desc>
+    <desc lang="en">Lucy Hockings speaks to Navi Pillay, winner of the 2026 Nobel Peace Prize.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0bvs4dq.jpg" />
   </programme>
   <programme start="20261212060000 +0000" stop="20261212063000 +0000" channel="BBCNews.uk">
@@ -1094,7 +1096,7 @@
   </programme>
   <programme start="20261212133000 +0000" stop="20261212140000 +0000" channel="BBCNews.uk">
     <title lang="en">The Interview: Navi Pillay</title>
-    <desc lang="en">Lucy Hockings speaks to Navi Pillay, winner of the Nobel Peace Prize.</desc>
+    <desc lang="en">Lucy Hockings speaks to Navi Pillay, winner of the 2026 Nobel Peace Prize.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0bvs4dq.jpg" />
   </programme>
   <programme start="20261212140000 +0000" stop="20261212143000 +0000" channel="BBCNews.uk">
@@ -1216,7 +1218,7 @@
   </programme>
   <programme start="20261213023000 +0000" stop="20261213030000 +0000" channel="BBCNews.uk">
     <title lang="en">The Interview: Navi Pillay</title>
-    <desc lang="en">Lucy Hockings speaks to Navi Pillay, winner of the Nobel Peace Prize.</desc>
+    <desc lang="en">Lucy Hockings speaks to Navi Pillay, winner of the 2026 Nobel Peace Prize.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0bvs4dq.jpg" />
   </programme>
   <programme start="20261213030000 +0000" stop="20261213033000 +0000" channel="BBCNews.uk">
@@ -1258,7 +1260,7 @@
   </programme>
   <programme start="20261213063000 +0000" stop="20261213070000 +0000" channel="BBCNews.uk">
     <title lang="en">The Interview: Navi Pillay</title>
-    <desc lang="en">Lucy Hockings speaks to Navi Pillay, winner of the Nobel Peace Prize.</desc>
+    <desc lang="en">Lucy Hockings speaks to Navi Pillay, winner of the 2026 Nobel Peace Prize.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0bvs4dq.jpg" />
   </programme>
   <programme start="20261213070000 +0000" stop="20261213073000 +0000" channel="BBCNews.uk">
