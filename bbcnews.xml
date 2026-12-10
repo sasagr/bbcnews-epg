@@ -114,9 +114,9 @@
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fpbn2v.jpg" />
   </programme>
   <programme start="20261210163000 +0000" stop="20261210164500 +0000" channel="BBCNews.uk">
-    <title lang="en">Business Today</title>
-    <desc lang="en">The latest business news from London and around the world.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0hvws0j.jpg" />
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261210164500 +0000" stop="20261210170000 +0000" channel="BBCNews.uk">
     <title lang="en">Verified Live</title>
@@ -149,9 +149,9 @@
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0hd093m.jpg" />
   </programme>
   <programme start="20261210193000 +0000" stop="20261210200000 +0000" channel="BBCNews.uk">
-    <title lang="en">The World Today with Maryam Moshiri</title>
-    <desc lang="en">Watch the best of the BBC's journalism from around the world.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0hd093m.jpg" />
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261210200000 +0000" stop="20261210203000 +0000" channel="BBCNews.uk">
     <title lang="en">The Context USA</title>
@@ -165,8 +165,9 @@
   </programme>
   <programme start="20261210210000 +0000" stop="20261210220000 +0000" channel="BBCNews.uk">
     <title lang="en">Question Time</title>
+    <sub-title lang="en">2026: 2026: NHS corridor care crisis</sub-title>
     <desc lang="en">Fiona Bruce presents an hour of debate from Northampton.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0d8kjcq.jpg" />
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0psmsg8.jpg" />
   </programme>
   <programme start="20261210220000 +0000" stop="20261210223000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News at Ten</title>
@@ -175,7 +176,8 @@
   </programme>
   <programme start="20261210223000 +0000" stop="20261210230000 +0000" channel="BBCNews.uk">
     <title lang="en">Newsnight</title>
-    <desc lang="en">Insights and global interviews on the news stories of the day. With Paddy O'Connell.</desc>
+    <sub-title lang="en">Putin to beef up forces on the Baltic</sub-title>
+    <desc lang="en">Putin vows to bolster Russia's defences in Kaliningrad. How worried should we be?</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0n2dqll.jpg" />
   </programme>
   <programme start="20261210230000 +0000" stop="20261211000000 +0000" channel="BBCNews.uk">
@@ -189,9 +191,9 @@
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261211003000 +0000" stop="20261211010000 +0000" channel="BBCNews.uk">
-    <title lang="en">Newscast</title>
-    <desc lang="en">Lighthearted discussion of the day's news.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0p86f7y.png" />
+    <title lang="en">The Interview: Navi Pillay</title>
+    <desc lang="en">Lucy Hockings speaks to Navi Pillay, winner of the 2026 Nobel Peace Prize.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0bvs4dq.jpg" />
   </programme>
   <programme start="20261211010000 +0000" stop="20261211013000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
@@ -200,7 +202,8 @@
   </programme>
   <programme start="20261211013000 +0000" stop="20261211020000 +0000" channel="BBCNews.uk">
     <title lang="en">The Interface</title>
-    <desc lang="en">The show that brings you the tech stories that matter most to you.</desc>
+    <sub-title lang="en">Should Cyber Warnings Worry You?</sub-title>
+    <desc lang="en">Cyber warnings, outages, AI: Thomas Germain and Jessica Maddox ask if we should worry.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0phgsm3.jpg" />
   </programme>
   <programme start="20261211020000 +0000" stop="20261211023000 +0000" channel="BBCNews.uk">
@@ -481,7 +484,8 @@
   </programme>
   <programme start="20261212033000 +0000" stop="20261212040000 +0000" channel="BBCNews.uk">
     <title lang="en">The Media Show</title>
-    <desc lang="en">A global, topical weekly show that lifts the hood on the entertainment and news business.</desc>
+    <sub-title lang="en">How Should the BBC Be Funded?</sub-title>
+    <desc lang="en">We discuss the process that decides the BBC’s future funding.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0hrb70c.jpg" />
   </programme>
   <programme start="20261212040000 +0000" stop="20261212043000 +0000" channel="BBCNews.uk">
@@ -532,7 +536,8 @@
   </programme>
   <programme start="20261212083000 +0000" stop="20261212090000 +0000" channel="BBCNews.uk">
     <title lang="en">The Media Show</title>
-    <desc lang="en">A global, topical weekly show that lifts the hood on the entertainment and news business.</desc>
+    <sub-title lang="en">How Should the BBC Be Funded?</sub-title>
+    <desc lang="en">We discuss the process that decides the BBC’s future funding.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0hrb70c.jpg" />
   </programme>
   <programme start="20261212090000 +0000" stop="20261212100000 +0000" channel="BBCNews.uk">
@@ -587,7 +592,8 @@
   </programme>
   <programme start="20261212143000 +0000" stop="20261212150000 +0000" channel="BBCNews.uk">
     <title lang="en">The Media Show</title>
-    <desc lang="en">A global, topical weekly show that lifts the hood on the entertainment and news business.</desc>
+    <sub-title lang="en">How Should the BBC Be Funded?</sub-title>
+    <desc lang="en">We discuss the process that decides the BBC’s future funding.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0hrb70c.jpg" />
   </programme>
   <programme start="20261212150000 +0000" stop="20261212153000 +0000" channel="BBCNews.uk">
@@ -903,7 +909,8 @@
   </programme>
   <programme start="20261214003000 +0000" stop="20261214010000 +0000" channel="BBCNews.uk">
     <title lang="en">The Media Show</title>
-    <desc lang="en">A global, topical weekly show that lifts the hood on the entertainment and news business.</desc>
+    <sub-title lang="en">How Should the BBC Be Funded?</sub-title>
+    <desc lang="en">We discuss the process that decides the BBC’s future funding.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0hrb70c.jpg" />
   </programme>
   <programme start="20261214010000 +0000" stop="20261214013000 +0000" channel="BBCNews.uk">
@@ -913,7 +920,8 @@
   </programme>
   <programme start="20261214013000 +0000" stop="20261214020000 +0000" channel="BBCNews.uk">
     <title lang="en">The Interface</title>
-    <desc lang="en">The show that brings you the tech stories that matter most to you.</desc>
+    <sub-title lang="en">Should Cyber Warnings Worry You?</sub-title>
+    <desc lang="en">Cyber warnings, outages, AI: Thomas Germain and Jessica Maddox ask if we should worry.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0phgsm3.jpg" />
   </programme>
   <programme start="20261214020000 +0000" stop="20261214023000 +0000" channel="BBCNews.uk">
@@ -1148,7 +1156,8 @@
   </programme>
   <programme start="20261214223000 +0000" stop="20261214231500 +0000" channel="BBCNews.uk">
     <title lang="en">Newsnight</title>
-    <desc lang="en">Insights and global interviews on the news stories of the day. With Victoria Derbyshire.</desc>
+    <sub-title lang="en">Joanne Young: The Newsnight Interview</sub-title>
+    <desc lang="en">In her first interview, Joanne Young talks to Victoria Derbyshire.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0n2dqll.jpg" />
   </programme>
   <programme start="20261214231500 +0000" stop="20261215000000 +0000" channel="BBCNews.uk">
