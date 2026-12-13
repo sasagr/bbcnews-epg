@@ -36,8 +36,9 @@
   </programme>
   <programme start="20261213090000 +0000" stop="20261213100000 +0000" channel="BBCNews.uk">
     <title lang="en">Sunday with Laura Kuenssberg</title>
-    <desc lang="en">Laura Kuenssberg talks to those making the news, inside and outside politics.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pkhpr5.jpg" />
+    <sub-title lang="en">The Ten-Year Plan, the Future of the BBC and President Herzog</sub-title>
+    <desc lang="en">Laura interviews Angela Rayner, Katie Lam, Isaac Herzog and Matt Brittin.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pt0xqx.jpg" />
   </programme>
   <programme start="20261213100000 +0000" stop="20261213103000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
@@ -144,8 +145,9 @@
   </programme>
   <programme start="20261213203000 +0000" stop="20261213210000 +0000" channel="BBCNews.uk">
     <title lang="en">Newscast</title>
+    <sub-title lang="en">Should Everyone Pay for the BBC?</sub-title>
     <desc lang="en">Lighthearted discussion of the day's news.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0p86f7y.png" />
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pt1qyj.jpg" />
   </programme>
   <programme start="20261213210000 +0000" stop="20261213220000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
