@@ -53,30 +53,10 @@
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
-  <programme start="20261216110000 +0000" stop="20261216113000 +0000" channel="BBCNews.uk">
+  <programme start="20261216110000 +0000" stop="20261216140000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261216113000 +0000" stop="20261216114500 +0000" channel="BBCNews.uk">
-    <title lang="en">Business Today</title>
-    <desc lang="en">The latest business news from London and around the world.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0hvws0j.jpg" />
-  </programme>
-  <programme start="20261216114500 +0000" stop="20261216115500 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261216115500 +0000" stop="20261216130000 +0000" channel="BBCNews.uk">
-    <title lang="en">Politics Live</title>
-    <desc lang="en">The big political issues of the day.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0mcfc71.jpg" />
-  </programme>
-  <programme start="20261216130000 +0000" stop="20261216140000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News at One</title>
-    <desc lang="en">The latest national and international news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fk7mhm.jpg" />
   </programme>
   <programme start="20261216140000 +0000" stop="20261216143000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News Now</title>
@@ -99,9 +79,9 @@
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fpbn2v.jpg" />
   </programme>
   <programme start="20261216153000 +0000" stop="20261216160000 +0000" channel="BBCNews.uk">
-    <title lang="en">Verified Live</title>
-    <desc lang="en">Matthew Amroliwala presents all the latest global and UK news, live from London.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fpbn2v.jpg" />
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261216160000 +0000" stop="20261216163000 +0000" channel="BBCNews.uk">
     <title lang="en">Verified Live</title>
@@ -190,7 +170,8 @@
   </programme>
   <programme start="20261217003000 +0000" stop="20261217010000 +0000" channel="BBCNews.uk">
     <title lang="en">Newscast</title>
-    <desc lang="en">Lighthearted discussion of the day's news.</desc>
+    <sub-title lang="en">What Does the £150 Fee Mean for You and the BBC?</sub-title>
+    <desc lang="en">The government has set out its new BBC funding plan to replace the current license fee.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0p86f7y.png" />
   </programme>
   <programme start="20261217010000 +0000" stop="20261217013000 +0000" channel="BBCNews.uk">
