@@ -83,12 +83,7 @@
     <desc lang="en">All the big stories, live as they happen, presented by Lucy Hockings.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fnmx95.jpg" />
   </programme>
-  <programme start="20261217143000 +0000" stop="20261217144500 +0000" channel="BBCNews.uk">
-    <title lang="en">Business Today - NYSE Opening Bell</title>
-    <desc lang="en">The latest business news from New York and around the world.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0hvwlbb.jpg" />
-  </programme>
-  <programme start="20261217144500 +0000" stop="20261217150000 +0000" channel="BBCNews.uk">
+  <programme start="20261217143000 +0000" stop="20261217150000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News Now</title>
     <desc lang="en">All the big stories, live as they happen, presented by Lucy Hockings.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fnmx95.jpg" />
@@ -131,7 +126,7 @@
   <programme start="20261217180000 +0000" stop="20261217183000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News at Six</title>
     <desc lang="en">The latest national and international news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0nh7frq.jpg" />
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pttqz7.jpg" />
   </programme>
   <programme start="20261217183000 +0000" stop="20261217190000 +0000" channel="BBCNews.uk">
     <title lang="en">The World Today with Maryam Moshiri</title>
@@ -174,9 +169,9 @@
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fjvy7w.jpg" />
   </programme>
   <programme start="20261217223000 +0000" stop="20261217230000 +0000" channel="BBCNews.uk">
-    <title lang="en">Newsnight</title>
-    <desc lang="en">Insights and global interviews on the crucial news stories of the day. With Nick Watt.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0n2dqll.jpg" />
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261217230000 +0000" stop="20261218000000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC World News America</title>
@@ -189,9 +184,9 @@
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261218003000 +0000" stop="20261218010000 +0000" channel="BBCNews.uk">
-    <title lang="en">Newscast</title>
-    <desc lang="en">Lighthearted discussion of the day's news.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0p86f7y.png" />
+    <title lang="en">John Simpson - 60 Years at the BBC</title>
+    <desc lang="en">BBC World Affairs editor John Simpson looks back at his extraordinary 60-year career.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pd6s90.jpg" />
   </programme>
   <programme start="20261218010000 +0000" stop="20261218013000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
