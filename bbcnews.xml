@@ -68,15 +68,10 @@
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
-  <programme start="20261217120000 +0000" stop="20261217123000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News Now</title>
-    <desc lang="en">All the big stories, live as they happen, presented by Lucy Hockings.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fnmx95.jpg" />
-  </programme>
-  <programme start="20261217123000 +0000" stop="20261217130000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News Now</title>
-    <desc lang="en">All the big stories, live as they happen, presented by Lucy Hockings.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fnmx95.jpg" />
+  <programme start="20261217120000 +0000" stop="20261217130000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261217130000 +0000" stop="20261217140000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News at One</title>
@@ -205,7 +200,8 @@
   </programme>
   <programme start="20261218013000 +0000" stop="20261218020000 +0000" channel="BBCNews.uk">
     <title lang="en">The Interface</title>
-    <desc lang="en">The show that brings you the tech stories that matter most to you.</desc>
+    <sub-title lang="en">Your Gadgets Are Listening. Now What?</sub-title>
+    <desc lang="en">Thomas Germain and Jessica Maddox wear gadgets that record everything. It gets awkward.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0phgsm3.jpg" />
   </programme>
   <programme start="20261218020000 +0000" stop="20261218023000 +0000" channel="BBCNews.uk">
@@ -491,7 +487,8 @@
   </programme>
   <programme start="20261219033000 +0000" stop="20261219040000 +0000" channel="BBCNews.uk">
     <title lang="en">The Media Show</title>
-    <desc lang="en">A global, topical weekly show that lifts the hood on the entertainment and news business.</desc>
+    <sub-title lang="en">The Future of BBC Funding</sub-title>
+    <desc lang="en">The British government’s plans for the future funding of the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0hrb70c.jpg" />
   </programme>
   <programme start="20261219040000 +0000" stop="20261219043000 +0000" channel="BBCNews.uk">
@@ -543,7 +540,8 @@
   </programme>
   <programme start="20261219083000 +0000" stop="20261219090000 +0000" channel="BBCNews.uk">
     <title lang="en">The Media Show</title>
-    <desc lang="en">A global, topical weekly show that lifts the hood on the entertainment and news business.</desc>
+    <sub-title lang="en">The Future of BBC Funding</sub-title>
+    <desc lang="en">The British government’s plans for the future funding of the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0hrb70c.jpg" />
   </programme>
   <programme start="20261219090000 +0000" stop="20261219100000 +0000" channel="BBCNews.uk">
@@ -600,7 +598,8 @@
   </programme>
   <programme start="20261219143000 +0000" stop="20261219150000 +0000" channel="BBCNews.uk">
     <title lang="en">The Media Show</title>
-    <desc lang="en">A global, topical weekly show that lifts the hood on the entertainment and news business.</desc>
+    <sub-title lang="en">The Future of BBC Funding</sub-title>
+    <desc lang="en">The British government’s plans for the future funding of the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0hrb70c.jpg" />
   </programme>
   <programme start="20261219150000 +0000" stop="20261219153000 +0000" channel="BBCNews.uk">
@@ -750,7 +749,8 @@
   </programme>
   <programme start="20261220063000 +0000" stop="20261220070000 +0000" channel="BBCNews.uk">
     <title lang="en">The Media Show</title>
-    <desc lang="en">A global, topical weekly show that lifts the hood on the entertainment and news business.</desc>
+    <sub-title lang="en">The Future of BBC Funding</sub-title>
+    <desc lang="en">The British government’s plans for the future funding of the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0hrb70c.jpg" />
   </programme>
   <programme start="20261220070000 +0000" stop="20261220073000 +0000" channel="BBCNews.uk">
@@ -913,7 +913,8 @@
   </programme>
   <programme start="20261221003000 +0000" stop="20261221010000 +0000" channel="BBCNews.uk">
     <title lang="en">The Media Show</title>
-    <desc lang="en">A global, topical weekly show that lifts the hood on the entertainment and news business.</desc>
+    <sub-title lang="en">The Future of BBC Funding</sub-title>
+    <desc lang="en">The British government’s plans for the future funding of the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0hrb70c.jpg" />
   </programme>
   <programme start="20261221010000 +0000" stop="20261221013000 +0000" channel="BBCNews.uk">
@@ -923,7 +924,8 @@
   </programme>
   <programme start="20261221013000 +0000" stop="20261221020000 +0000" channel="BBCNews.uk">
     <title lang="en">The Interface</title>
-    <desc lang="en">The show that brings you the tech stories that matter most to you.</desc>
+    <sub-title lang="en">Your Gadgets Are Listening. Now What?</sub-title>
+    <desc lang="en">Thomas Germain and Jessica Maddox wear gadgets that record everything. It gets awkward.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0phgsm3.jpg" />
   </programme>
   <programme start="20261221020000 +0000" stop="20261221023000 +0000" channel="BBCNews.uk">
@@ -1158,7 +1160,8 @@
   </programme>
   <programme start="20261221223000 +0000" stop="20261221230000 +0000" channel="BBCNews.uk">
     <title lang="en">The Media Show</title>
-    <desc lang="en">A global, topical weekly show that lifts the hood on the entertainment and news business.</desc>
+    <sub-title lang="en">The Future of BBC Funding</sub-title>
+    <desc lang="en">The British government’s plans for the future funding of the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0hrb70c.jpg" />
   </programme>
   <programme start="20261221230000 +0000" stop="20261222000000 +0000" channel="BBCNews.uk">
@@ -1433,9 +1436,9 @@
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261223003000 +0000" stop="20261223010000 +0000" channel="BBCNews.uk">
-    <title lang="en">Newscast</title>
-    <desc lang="en">Lighthearted discussion of the day's news.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0p86f7y.png" />
+    <title lang="en">Tech Now</title>
+    <desc lang="en">Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0kxxp17.jpg" />
   </programme>
   <programme start="20261223010000 +0000" stop="20261223013000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
@@ -1444,7 +1447,8 @@
   </programme>
   <programme start="20261223013000 +0000" stop="20261223020000 +0000" channel="BBCNews.uk">
     <title lang="en">The Media Show</title>
-    <desc lang="en">A global, topical weekly show that lifts the hood on the entertainment and news business.</desc>
+    <sub-title lang="en">The Future of BBC Funding</sub-title>
+    <desc lang="en">The British government’s plans for the future funding of the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0hrb70c.jpg" />
   </programme>
   <programme start="20261223020000 +0000" stop="20261223023000 +0000" channel="BBCNews.uk">
@@ -1716,8 +1720,8 @@
   </programme>
   <programme start="20261224023000 +0000" stop="20261224030000 +0000" channel="BBCNews.uk">
     <title lang="en">The Climate Question</title>
-    <sub-title lang="en">Can Fashion Go Green?</sub-title>
-    <desc lang="en">How can the global fashion industry cut its growing carbon footprint?</desc>
+    <sub-title lang="en">Does Clean Tech Harm the Planet?</sub-title>
+    <desc lang="en">Mining lithium and copper is vital for clean energy, but could also hurt the environment.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0nc7wt0.jpg" />
   </programme>
   <programme start="20261224030000 +0000" stop="20261224033000 +0000" channel="BBCNews.uk">
@@ -1739,7 +1743,7 @@
     <title lang="en">Review</title>
     <sub-title lang="en">2026: 1. The Biggest Stories</sub-title>
     <desc lang="en">BBC News looks back at some of the biggest stories of the year.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p04ksw0j.jpg" />
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0ptqwnw.jpg" />
   </programme>
   <programme start="20261224050000 +0000" stop="20261224053000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
@@ -1750,6 +1754,6 @@
     <title lang="en">Review</title>
     <sub-title lang="en">2026: 4. We Remember</sub-title>
     <desc lang="en">BBC News remembers some of those who have left us this year.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p04ksw0j.jpg" />
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0ptqx3f.jpg" />
   </programme>
 </tv>
