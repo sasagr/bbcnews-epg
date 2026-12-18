@@ -126,7 +126,7 @@
   <programme start="20261218180000 +0000" stop="20261218183000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News at Six</title>
     <desc lang="en">The latest national and international news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0nh7frq.jpg" />
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pv1vnj.jpg" />
   </programme>
   <programme start="20261218183000 +0000" stop="20261218190000 +0000" channel="BBCNews.uk">
     <title lang="en">The World Today with Maryam Moshiri</title>
@@ -1169,10 +1169,9 @@
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0gq408g.jpg" />
   </programme>
   <programme start="20261222223000 +0000" stop="20261222230000 +0000" channel="BBCNews.uk">
-    <title lang="en">The Firing Line</title>
-    <sub-title lang="en">2026</sub-title>
-    <desc lang="en">Celebrating courageous journalism, John Simpson profiles Rory Peck Award winners.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pnnj2t.jpg" />
+    <title lang="en">Elbridge Colby: The Interview</title>
+    <desc lang="en">Sumi Somaskanda speaks with the US Under Secretary of Defense for Policy.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0bvs4dq.jpg" />
   </programme>
   <programme start="20261222230000 +0000" stop="20261223000000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC World News America</title>
@@ -1480,9 +1479,9 @@
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0hwqglj.jpg" />
   </programme>
   <programme start="20261224033000 +0000" stop="20261224040000 +0000" channel="BBCNews.uk">
-    <title lang="en">The Road to Hope with Fergal Keane</title>
-    <desc lang="en">Fergal Keane has spent 40 years seeing the worst of humanity. So why is he full of hope?</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0np44tj.jpg" />
+    <title lang="en">Elbridge Colby: The Interview</title>
+    <desc lang="en">Sumi Somaskanda speaks with the US Under Secretary of Defense for Policy.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0bvs4dq.jpg" />
   </programme>
   <programme start="20261224040000 +0000" stop="20261224043000 +0000" channel="BBCNews.uk">
     <title lang="en">Newsday</title>
