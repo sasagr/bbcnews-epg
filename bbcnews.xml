@@ -3,239 +3,6 @@
   <channel id="BBCNews.uk">
     <display-name>BBC News</display-name>
   </channel>
-  <programme start="20261219060000 +0000" stop="20261219063000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261219063000 +0000" stop="20261219070000 +0000" channel="BBCNews.uk">
-    <title lang="en">Tech Now</title>
-    <sub-title lang="en">GTA: A Gaming Phenomenon</sub-title>
-    <desc lang="en">Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0ptymkf.jpg" />
-  </programme>
-  <programme start="20261219070000 +0000" stop="20261219073000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News (Signed)</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pcxb6q.jpg" />
-  </programme>
-  <programme start="20261219073000 +0000" stop="20261219080000 +0000" channel="BBCNews.uk">
-    <title lang="en">The President's Path</title>
-    <sub-title lang="en">Trump’s Cuba Plan?</sub-title>
-    <desc lang="en">After the G20 summit does Trump have his eyes on Cuba?</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0kl4r55.jpg" />
-  </programme>
-  <programme start="20261219080000 +0000" stop="20261219083000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261219083000 +0000" stop="20261219090000 +0000" channel="BBCNews.uk">
-    <title lang="en">The Media Show</title>
-    <sub-title lang="en">The Future of BBC Funding</sub-title>
-    <desc lang="en">The British government’s plans for the future funding of the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0hrb70c.jpg" />
-  </programme>
-  <programme start="20261219090000 +0000" stop="20261219100000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261219100000 +0000" stop="20261219103000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261219103000 +0000" stop="20261219110000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261219110000 +0000" stop="20261219113000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261219113000 +0000" stop="20261219120000 +0000" channel="BBCNews.uk">
-    <title lang="en">Global Eye</title>
-    <sub-title lang="en">Syria: A United Nation?</sub-title>
-    <desc lang="en">Feras Kilani reports from Syria as the country’s new leaders seek to rebuild the nation.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pt2jqd.png" />
-  </programme>
-  <programme start="20261219120000 +0000" stop="20261219123000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261219123000 +0000" stop="20261219130000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261219130000 +0000" stop="20261219133000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261219133000 +0000" stop="20261219140000 +0000" channel="BBCNews.uk">
-    <title lang="en">Nobel Minds</title>
-    <sub-title lang="en">2026: 1. Physics and Economics</sub-title>
-    <desc lang="en">A discussion with the winners of this year's Nobel Prizes in Physics and Economics.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0gwg8p6.jpg" />
-  </programme>
-  <programme start="20261219140000 +0000" stop="20261219143000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261219143000 +0000" stop="20261219150000 +0000" channel="BBCNews.uk">
-    <title lang="en">The Media Show</title>
-    <sub-title lang="en">The Future of BBC Funding</sub-title>
-    <desc lang="en">The British government’s plans for the future funding of the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0hrb70c.jpg" />
-  </programme>
-  <programme start="20261219150000 +0000" stop="20261219153000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261219153000 +0000" stop="20261219160000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261219160000 +0000" stop="20261219163000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261219163000 +0000" stop="20261219170000 +0000" channel="BBCNews.uk">
-    <title lang="en">Tech Now</title>
-    <sub-title lang="en">GTA: A Gaming Phenomenon</sub-title>
-    <desc lang="en">Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0ptymkf.jpg" />
-  </programme>
-  <programme start="20261219170000 +0000" stop="20261219180000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261219180000 +0000" stop="20261219183000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261219183000 +0000" stop="20261219190000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC including a round-up of the day's sporting action.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261219190000 +0000" stop="20261219193000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261219193000 +0000" stop="20261219200000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC including a round-up of the day's sporting action.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261219200000 +0000" stop="20261219203000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261219203000 +0000" stop="20261219210000 +0000" channel="BBCNews.uk">
-    <title lang="en">Global Eye</title>
-    <sub-title lang="en">Syria: A United Nation?</sub-title>
-    <desc lang="en">Feras Kilani reports from Syria as the country’s new leaders seek to rebuild the nation.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pt2jqd.png" />
-  </programme>
-  <programme start="20261219210000 +0000" stop="20261219220000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261219220000 +0000" stop="20261219230000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261219230000 +0000" stop="20261219233000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261219233000 +0000" stop="20261220000000 +0000" channel="BBCNews.uk">
-    <title lang="en">Talking Business</title>
-    <desc lang="en">What's in store for the global economy in 2027? We hear where the biggest challenges lie.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p02vjwnw.jpg" />
-  </programme>
-  <programme start="20261220000000 +0000" stop="20261220003000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261220003000 +0000" stop="20261220010000 +0000" channel="BBCNews.uk">
-    <title lang="en">The President's Path</title>
-    <sub-title lang="en">Trump’s Cuba Plan?</sub-title>
-    <desc lang="en">After the G20 summit does Trump have his eyes on Cuba?</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0kl4r55.jpg" />
-  </programme>
-  <programme start="20261220010000 +0000" stop="20261220013000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261220013000 +0000" stop="20261220020000 +0000" channel="BBCNews.uk">
-    <title lang="en">Amazing Hotels: Life Beyond the Lobby</title>
-    <sub-title lang="en">Shorts: 1. Argos in Cappadocia: Part 1</sub-title>
-    <desc lang="en">Rob Rinder and Monica Galetti travel to Turkey.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pr6tp6.jpg" />
-  </programme>
-  <programme start="20261220020000 +0000" stop="20261220023000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261220023000 +0000" stop="20261220030000 +0000" channel="BBCNews.uk">
-    <title lang="en">Nobel Minds</title>
-    <sub-title lang="en">2026: 2. Medicine and Chemistry</sub-title>
-    <desc lang="en">A discussion with the winners of this year's Nobel Prizes in Medicine and Chemistry.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0gwg8p6.jpg" />
-  </programme>
-  <programme start="20261220030000 +0000" stop="20261220033000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261220033000 +0000" stop="20261220040000 +0000" channel="BBCNews.uk">
-    <title lang="en">Global Eye</title>
-    <sub-title lang="en">Syria: A United Nation?</sub-title>
-    <desc lang="en">Feras Kilani reports from Syria as the country’s new leaders seek to rebuild the nation.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pt2jqd.png" />
-  </programme>
-  <programme start="20261220040000 +0000" stop="20261220043000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261220043000 +0000" stop="20261220050000 +0000" channel="BBCNews.uk">
-    <title lang="en">China's Greatest Treasures</title>
-    <sub-title lang="en">Series 2: 5. The Art of the Dragon</sub-title>
-    <desc lang="en">The dragon is the ultimate symbol of China; people call themselves its descendants.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0kmkf7h.jpg" />
-  </programme>
-  <programme start="20261220050000 +0000" stop="20261220053000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261220053000 +0000" stop="20261220060000 +0000" channel="BBCNews.uk">
-    <title lang="en">Talking Business</title>
-    <desc lang="en">What's in store for the global economy in 2027? We hear where the biggest challenges lie.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p02vjwnw.jpg" />
-  </programme>
   <programme start="20261220060000 +0000" stop="20261220063000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
@@ -1791,5 +1558,238 @@
     <sub-title lang="en">The Year in Artificial Intelligence</sub-title>
     <desc lang="en">AI Decoded looks at the year's developments in artificial intelligence.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0l50q1s.jpg" />
+  </programme>
+  <programme start="20261226060000 +0000" stop="20261226063000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261226063000 +0000" stop="20261226070000 +0000" channel="BBCNews.uk">
+    <title lang="en">Review</title>
+    <sub-title lang="en">2026: 4. We Remember</sub-title>
+    <desc lang="en">BBC News remembers some of those who have left us this year.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0ptqx3f.jpg" />
+  </programme>
+  <programme start="20261226070000 +0000" stop="20261226073000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261226073000 +0000" stop="20261226080000 +0000" channel="BBCNews.uk">
+    <title lang="en">The President's Path</title>
+    <sub-title lang="en">A Year in Review - Part 1</sub-title>
+    <desc lang="en">The first six months of 2026, as President Trump continues his second term.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0kl4r55.jpg" />
+  </programme>
+  <programme start="20261226080000 +0000" stop="20261226083000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261226083000 +0000" stop="20261226090000 +0000" channel="BBCNews.uk">
+    <title lang="en">Review</title>
+    <sub-title lang="en">2026: 2. The Royal Year</sub-title>
+    <desc lang="en">BBC News reflects on significant events for the royal family this year.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0ptqwrz.jpg" />
+  </programme>
+  <programme start="20261226090000 +0000" stop="20261226100000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261226100000 +0000" stop="20261226103000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261226103000 +0000" stop="20261226110000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261226110000 +0000" stop="20261226113000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261226113000 +0000" stop="20261226120000 +0000" channel="BBCNews.uk">
+    <title lang="en">Talking Movies</title>
+    <sub-title lang="en">Review of 2026</sub-title>
+    <desc lang="en">This year's cinematic trends and how the industry has responded to the challenges of AI.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0c80mhr.jpg" />
+  </programme>
+  <programme start="20261226120000 +0000" stop="20261226123000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261226123000 +0000" stop="20261226130000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261226130000 +0000" stop="20261226133000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261226133000 +0000" stop="20261226140000 +0000" channel="BBCNews.uk">
+    <title lang="en">AI Decoded</title>
+    <sub-title lang="en">The Year in Artificial Intelligence</sub-title>
+    <desc lang="en">AI Decoded looks at the year's developments in artificial intelligence.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0l50q1s.jpg" />
+  </programme>
+  <programme start="20261226140000 +0000" stop="20261226143000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261226143000 +0000" stop="20261226150000 +0000" channel="BBCNews.uk">
+    <title lang="en">Review</title>
+    <sub-title lang="en">2026: 1. The Biggest Stories</sub-title>
+    <desc lang="en">BBC News looks back at some of the biggest stories of the year.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0ptqwnw.jpg" />
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226153000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261226153000 +0000" stop="20261226160000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261226160000 +0000" stop="20261226163000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261226163000 +0000" stop="20261226170000 +0000" channel="BBCNews.uk">
+    <title lang="en">Talking Movies</title>
+    <sub-title lang="en">Review of 2026</sub-title>
+    <desc lang="en">This year's cinematic trends and how the industry has responded to the challenges of AI.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0c80mhr.jpg" />
+  </programme>
+  <programme start="20261226170000 +0000" stop="20261226180000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC including a round-up of the day's sporting action.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261226190000 +0000" stop="20261226193000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261226193000 +0000" stop="20261226200000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC including a round-up of the day's sporting action.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261226200000 +0000" stop="20261226203000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261226203000 +0000" stop="20261226210000 +0000" channel="BBCNews.uk">
+    <title lang="en">AI Decoded</title>
+    <sub-title lang="en">The Year in Artificial Intelligence</sub-title>
+    <desc lang="en">AI Decoded looks at the year's developments in artificial intelligence.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0l50q1s.jpg" />
+  </programme>
+  <programme start="20261226210000 +0000" stop="20261226220000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261226220000 +0000" stop="20261226230000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261226230000 +0000" stop="20261226233000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261226233000 +0000" stop="20261227000000 +0000" channel="BBCNews.uk">
+    <title lang="en">Talking Business</title>
+    <desc lang="en">Why are record amounts of money pouring into sport?</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p02vjwnw.jpg" />
+  </programme>
+  <programme start="20261227000000 +0000" stop="20261227003000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261227003000 +0000" stop="20261227010000 +0000" channel="BBCNews.uk">
+    <title lang="en">Talking Movies</title>
+    <sub-title lang="en">Review of 2026</sub-title>
+    <desc lang="en">This year's cinematic trends and how the industry has responded to the challenges of AI.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0c80mhr.jpg" />
+  </programme>
+  <programme start="20261227010000 +0000" stop="20261227013000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261227013000 +0000" stop="20261227020000 +0000" channel="BBCNews.uk">
+    <title lang="en">Amazing Hotels: Life Beyond the Lobby</title>
+    <sub-title lang="en">Shorts: 2. Argos in Cappadocia: Part 2</sub-title>
+    <desc lang="en">Rob Rinder and Monica Galetti continue their stay at Argos in Cappadocia, Turkey.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pr6tw6.jpg" />
+  </programme>
+  <programme start="20261227020000 +0000" stop="20261227023000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261227023000 +0000" stop="20261227030000 +0000" channel="BBCNews.uk">
+    <title lang="en">AI Decoded</title>
+    <sub-title lang="en">The Year in Artificial Intelligence</sub-title>
+    <desc lang="en">AI Decoded looks at the year's developments in artificial intelligence.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0l50q1s.jpg" />
+  </programme>
+  <programme start="20261227030000 +0000" stop="20261227033000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261227033000 +0000" stop="20261227040000 +0000" channel="BBCNews.uk">
+    <title lang="en">Review</title>
+    <sub-title lang="en">2026: 2. The Royal Year</sub-title>
+    <desc lang="en">BBC News reflects on significant events for the royal family this year.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0ptqwrz.jpg" />
+  </programme>
+  <programme start="20261227040000 +0000" stop="20261227043000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261227043000 +0000" stop="20261227050000 +0000" channel="BBCNews.uk">
+    <title lang="en">China's Greatest Treasures</title>
+    <sub-title lang="en">Series 2: 6. The Art of the Garden</sub-title>
+    <desc lang="en">Alastair Sooke explores the aesthetics and philosophy of traditional Chinese gardens.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0kmkf7h.jpg" />
+  </programme>
+  <programme start="20261227050000 +0000" stop="20261227053000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261227053000 +0000" stop="20261227060000 +0000" channel="BBCNews.uk">
+    <title lang="en">Talking Business</title>
+    <desc lang="en">Why are record amounts of money pouring into sport?</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p02vjwnw.jpg" />
   </programme>
 </tv>
