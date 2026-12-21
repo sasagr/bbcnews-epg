@@ -78,40 +78,25 @@
     <desc lang="en">All the big stories, live as they happen, presented by Lucy Hockings.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fnmx95.jpg" />
   </programme>
-  <programme start="20261221130000 +0000" stop="20261221140000 +0000" channel="BBCNews.uk">
+  <programme start="20261221130000 +0000" stop="20261221133500 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News at One</title>
     <desc lang="en">The latest national and international news from the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fk7mhm.jpg" />
   </programme>
-  <programme start="20261221140000 +0000" stop="20261221143000 +0000" channel="BBCNews.uk">
+  <programme start="20261221133500 +0000" stop="20261221140000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News Now</title>
     <desc lang="en">All the big stories, live as they happen, presented by Lucy Hockings.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fnmx95.jpg" />
   </programme>
-  <programme start="20261221143000 +0000" stop="20261221144500 +0000" channel="BBCNews.uk">
-    <title lang="en">Business Today - NYSE Opening Bell</title>
-    <desc lang="en">The latest business news from New York and around the world.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0hvwlbb.jpg" />
-  </programme>
-  <programme start="20261221144500 +0000" stop="20261221150000 +0000" channel="BBCNews.uk">
+  <programme start="20261221140000 +0000" stop="20261221141500 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News Now</title>
     <desc lang="en">All the big stories, live as they happen, presented by Lucy Hockings.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fnmx95.jpg" />
   </programme>
-  <programme start="20261221150000 +0000" stop="20261221153000 +0000" channel="BBCNews.uk">
-    <title lang="en">Verified Live</title>
-    <desc lang="en">Matthew Amroliwala presents all the latest global and UK news, live from London.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fpbn2v.jpg" />
-  </programme>
-  <programme start="20261221153000 +0000" stop="20261221160000 +0000" channel="BBCNews.uk">
-    <title lang="en">Verified Live</title>
-    <desc lang="en">Matthew Amroliwala presents all the latest global and UK news, live from London.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fpbn2v.jpg" />
-  </programme>
-  <programme start="20261221160000 +0000" stop="20261221163000 +0000" channel="BBCNews.uk">
-    <title lang="en">Verified Live</title>
-    <desc lang="en">Matthew Amroliwala presents all the latest global and UK news, live from London.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fpbn2v.jpg" />
+  <programme start="20261221141500 +0000" stop="20261221163000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261221163000 +0000" stop="20261221164500 +0000" channel="BBCNews.uk">
     <title lang="en">Business Today</title>
@@ -442,7 +427,7 @@
   <programme start="20261222223000 +0000" stop="20261222230000 +0000" channel="BBCNews.uk">
     <title lang="en">Elbridge Colby: The Interview</title>
     <desc lang="en">Sumi Somaskanda speaks with the US under secretary of defence for policy.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0bvs4dq.jpg" />
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pvfkkj.jpg" />
   </programme>
   <programme start="20261222230000 +0000" stop="20261223000000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC World News America</title>
@@ -752,7 +737,7 @@
   <programme start="20261224033000 +0000" stop="20261224040000 +0000" channel="BBCNews.uk">
     <title lang="en">Elbridge Colby: The Interview</title>
     <desc lang="en">Sumi Somaskanda speaks with the US under secretary of defence for policy.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0bvs4dq.jpg" />
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pvfkkj.jpg" />
   </programme>
   <programme start="20261224040000 +0000" stop="20261224043000 +0000" channel="BBCNews.uk">
     <title lang="en">Newsday</title>
@@ -932,8 +917,8 @@
   </programme>
   <programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="BBCNews.uk">
     <title lang="en">The President's Path</title>
-    <sub-title lang="en">A Year in Review - Part 1</sub-title>
-    <desc lang="en">The first six months of 2026, as President Trump continues his second term.</desc>
+    <sub-title lang="en">Trump's 2026, Ups and Downs: Part 1</sub-title>
+    <desc lang="en">A look back on the first half of 2026.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0kl4r55.jpg" />
   </programme>
   <programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="BBCNews.uk">
@@ -1245,8 +1230,8 @@
   </programme>
   <programme start="20261225233000 +0000" stop="20261226000000 +0000" channel="BBCNews.uk">
     <title lang="en">The President's Path</title>
-    <sub-title lang="en">A Year in Review - Part 1</sub-title>
-    <desc lang="en">The first six months of 2026, as President Trump continues his second term.</desc>
+    <sub-title lang="en">Trump's 2026, Ups and Downs: Part 1</sub-title>
+    <desc lang="en">A look back on the first half of 2026.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0kl4r55.jpg" />
   </programme>
   <programme start="20261226000000 +0000" stop="20261226003000 +0000" channel="BBCNews.uk">
@@ -1333,8 +1318,8 @@
   </programme>
   <programme start="20261226073000 +0000" stop="20261226080000 +0000" channel="BBCNews.uk">
     <title lang="en">The President's Path</title>
-    <sub-title lang="en">A Year in Review - Part 1</sub-title>
-    <desc lang="en">The first six months of 2026, as President Trump continues his second term.</desc>
+    <sub-title lang="en">Trump's 2026, Ups and Downs: Part 1</sub-title>
+    <desc lang="en">A look back on the first half of 2026.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0kl4r55.jpg" />
   </programme>
   <programme start="20261226080000 +0000" stop="20261226083000 +0000" channel="BBCNews.uk">
@@ -1601,8 +1586,8 @@
   </programme>
   <programme start="20261227113000 +0000" stop="20261227120000 +0000" channel="BBCNews.uk">
     <title lang="en">The President's Path</title>
-    <sub-title lang="en">A Year in Review - Part 1</sub-title>
-    <desc lang="en">The first six months of 2026, as President Trump continues his second term.</desc>
+    <sub-title lang="en">Trump's 2026, Ups and Downs: Part 1</sub-title>
+    <desc lang="en">A look back on the first half of 2026.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0kl4r55.jpg" />
   </programme>
   <programme start="20261227120000 +0000" stop="20261227123000 +0000" channel="BBCNews.uk">
@@ -1733,8 +1718,8 @@
   </programme>
   <programme start="20261228013000 +0000" stop="20261228020000 +0000" channel="BBCNews.uk">
     <title lang="en">The President's Path</title>
-    <sub-title lang="en">A Year in Review - Part 1</sub-title>
-    <desc lang="en">The first six months of 2026, as President Trump continues his second term.</desc>
+    <sub-title lang="en">Trump's 2026, Ups and Downs: Part 1</sub-title>
+    <desc lang="en">A look back on the first half of 2026.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0kl4r55.jpg" />
   </programme>
   <programme start="20261228020000 +0000" stop="20261228023000 +0000" channel="BBCNews.uk">
