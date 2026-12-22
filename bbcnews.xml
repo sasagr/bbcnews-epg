@@ -232,7 +232,8 @@
   </programme>
   <programme start="20261223034500 +0000" stop="20261223040000 +0000" channel="BBCNews.uk">
     <title lang="en">Asia Specific</title>
-    <desc lang="en">Insights and conversations on the stories shaping Asia Pacific. Hosted by Mariko Oi.</desc>
+    <sub-title lang="en">Does Military Service Prepare Conscripts to Fight?</sub-title>
+    <desc lang="en">Does Taiwan’s year-long military service help prepare its soldiers if China makes a move?</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0n24m0y.jpg" />
   </programme>
   <programme start="20261223040000 +0000" stop="20261223043000 +0000" channel="BBCNews.uk">
@@ -247,7 +248,8 @@
   </programme>
   <programme start="20261223044500 +0000" stop="20261223050000 +0000" channel="BBCNews.uk">
     <title lang="en">Asia Specific</title>
-    <desc lang="en">Insights and conversations on the stories shaping Asia Pacific. Hosted by Mariko Oi.</desc>
+    <sub-title lang="en">Does Military Service Prepare Conscripts to Fight?</sub-title>
+    <desc lang="en">Does Taiwan’s year-long military service help prepare its soldiers if China makes a move?</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0n24m0y.jpg" />
   </programme>
   <programme start="20261223050000 +0000" stop="20261223053000 +0000" channel="BBCNews.uk">
@@ -1036,7 +1038,7 @@
     <title lang="en">The Travel Show</title>
     <sub-title lang="en">Winter Warmers: Best Bits</sub-title>
     <desc lang="en">A delve into the archive to bring you some of our favourite winter warmers.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p01s92th.jpg" />
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pvnjfb.jpg" />
   </programme>
   <programme start="20261226050000 +0000" stop="20261226053000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
