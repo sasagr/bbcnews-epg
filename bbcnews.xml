@@ -575,10 +575,16 @@
     <desc lang="en">BBC News reflects on significant events for the royal family this year.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0ptqwrz.jpg" />
   </programme>
-  <programme start="20261226090000 +0000" stop="20261226100000 +0000" channel="BBCNews.uk">
+  <programme start="20261226090000 +0000" stop="20261226093000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  </programme>
+  <programme start="20261226093000 +0000" stop="20261226100000 +0000" channel="BBCNews.uk">
+    <title lang="en">Review</title>
+    <sub-title lang="en">2026: 3. The Year in Sport</sub-title>
+    <desc lang="en">BBC News looks at some of the year's biggest sporting moments.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0ptqwxt.jpg" />
   </programme>
   <programme start="20261226100000 +0000" stop="20261226103000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
@@ -792,9 +798,10 @@
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pcxb6q.jpg" />
   </programme>
   <programme start="20261227073000 +0000" stop="20261227080000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+    <title lang="en">Review</title>
+    <sub-title lang="en">2026: 2. The Royal Year</sub-title>
+    <desc lang="en">BBC News reflects on significant events for the royal family this year.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0ptqwrz.jpg" />
   </programme>
   <programme start="20261227080000 +0000" stop="20261227083000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
@@ -802,14 +809,21 @@
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261227083000 +0000" stop="20261227090000 +0000" channel="BBCNews.uk">
+    <title lang="en">Review</title>
+    <sub-title lang="en">2026: 1. The Biggest Stories</sub-title>
+    <desc lang="en">BBC News looks back at some of the biggest stories of the year.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0ptqwnw.jpg" />
+  </programme>
+  <programme start="20261227090000 +0000" stop="20261227093000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
-  <programme start="20261227090000 +0000" stop="20261227100000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
+  <programme start="20261227093000 +0000" stop="20261227100000 +0000" channel="BBCNews.uk">
+    <title lang="en">AI Decoded</title>
+    <sub-title lang="en">The Year in Artificial Intelligence</sub-title>
+    <desc lang="en">AI Decoded looks at the year's developments in artificial intelligence.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0l50q1s.jpg" />
   </programme>
   <programme start="20261227100000 +0000" stop="20261227103000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
