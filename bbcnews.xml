@@ -32,9 +32,9 @@
   </programme>
   <programme start="20261227083000 +0000" stop="20261227090000 +0000" channel="BBCNews.uk">
     <title lang="en">Review</title>
-    <sub-title lang="en">2026: 1. The Biggest Stories</sub-title>
-    <desc lang="en">BBC News looks back at some of the biggest stories of the year.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0ptqwnw.jpg" />
+    <sub-title lang="en">2026: 4. We Remember</sub-title>
+    <desc lang="en">BBC News remembers some of those who have left us this year.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0ptqx3f.jpg" />
   </programme>
   <programme start="20261227090000 +0000" stop="20261227093000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
