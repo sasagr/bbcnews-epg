@@ -3,27 +3,15 @@
   <channel id="BBCNews.uk">
     <display-name>BBC News</display-name>
   </channel>
-  <programme start="20261229060000 +0000" stop="20261229063000 +0000" channel="BBCNews.uk">
+  <programme start="20261229060000 +0000" stop="20261229070000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
-  <programme start="20261229063000 +0000" stop="20261229070000 +0000" channel="BBCNews.uk">
-    <title lang="en">Talking Movies</title>
-    <sub-title lang="en">American Cinema Special</sub-title>
-    <desc lang="en">On America's 250th anniversary, what can classic movies tell us about the country?</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0nv30s1.jpg" />
-  </programme>
-  <programme start="20261229070000 +0000" stop="20261229073000 +0000" channel="BBCNews.uk">
+  <programme start="20261229070000 +0000" stop="20261229080000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20261229073000 +0000" stop="20261229080000 +0000" channel="BBCNews.uk">
-    <title lang="en">Scams &amp; Scandals</title>
-    <sub-title lang="en">Sunshine and Secrets: The Hidden Side of IVF</sub-title>
-    <desc lang="en">The story of what happens when the sperm or egg donor you choose isn't the one you get.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0n75hg5.jpg" />
   </programme>
   <programme start="20261229080000 +0000" stop="20261229083000 +0000" channel="BBCNews.uk">
     <title lang="en">Signed: BBC News</title>
@@ -31,43 +19,24 @@
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pcxb6q.jpg" />
   </programme>
   <programme start="20261229083000 +0000" stop="20261229090000 +0000" channel="BBCNews.uk">
-    <title lang="en">Review</title>
-    <sub-title lang="en">2026: 1. The Biggest Stories</sub-title>
-    <desc lang="en">BBC News looks back at some of the biggest stories of the year.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0ptqwnw.jpg" />
-  </programme>
-  <programme start="20261229090000 +0000" stop="20261229093000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
-  <programme start="20261229093000 +0000" stop="20261229100000 +0000" channel="BBCNews.uk">
-    <title lang="en">AI Decoded</title>
-    <sub-title lang="en">The Year in Artificial Intelligence</sub-title>
-    <desc lang="en">AI Decoded looks at the year's developments in artificial intelligence.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0l50q1s.jpg" />
-  </programme>
-  <programme start="20261229100000 +0000" stop="20261229103000 +0000" channel="BBCNews.uk">
+  <programme start="20261229090000 +0000" stop="20261229100000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
-  <programme start="20261229103000 +0000" stop="20261229110000 +0000" channel="BBCNews.uk">
-    <title lang="en">Nobel Minds</title>
-    <sub-title lang="en">2026: 2. Medicine and Chemistry</sub-title>
-    <desc lang="en">A discussion with the winners of this year's Nobel Prizes in Medicine and Chemistry.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0gwg8p6.jpg" />
-  </programme>
-  <programme start="20261229110000 +0000" stop="20261229113000 +0000" channel="BBCNews.uk">
+  <programme start="20261229100000 +0000" stop="20261229110000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
-  <programme start="20261229113000 +0000" stop="20261229120000 +0000" channel="BBCNews.uk">
-    <title lang="en">Talking Movies</title>
-    <sub-title lang="en">American Cinema Special</sub-title>
-    <desc lang="en">On America's 250th anniversary, what can classic movies tell us about the country?</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0nv30s1.jpg" />
+  <programme start="20261229110000 +0000" stop="20261229120000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261229120000 +0000" stop="20261229123000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
@@ -85,43 +54,24 @@
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261229133000 +0000" stop="20261229140000 +0000" channel="BBCNews.uk">
-    <title lang="en">Scams &amp; Scandals</title>
-    <sub-title lang="en">Sunshine and Secrets: The Hidden Side of IVF</sub-title>
-    <desc lang="en">The story of what happens when the sperm or egg donor you choose isn't the one you get.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0n75hg5.jpg" />
-  </programme>
-  <programme start="20261229140000 +0000" stop="20261229143000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
-  <programme start="20261229143000 +0000" stop="20261229150000 +0000" channel="BBCNews.uk">
-    <title lang="en">Review</title>
-    <sub-title lang="en">2026: 1. The Biggest Stories</sub-title>
-    <desc lang="en">BBC News looks back at some of the biggest stories of the year.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0ptqwnw.jpg" />
-  </programme>
-  <programme start="20261229150000 +0000" stop="20261229153000 +0000" channel="BBCNews.uk">
+  <programme start="20261229140000 +0000" stop="20261229150000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
-  <programme start="20261229153000 +0000" stop="20261229160000 +0000" channel="BBCNews.uk">
-    <title lang="en">The President's Path</title>
-    <sub-title lang="en">Trump's 2026, Ups and Downs: Part 1</sub-title>
-    <desc lang="en">A look back on the first half of 2026.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0kl4r55.jpg" />
-  </programme>
-  <programme start="20261229160000 +0000" stop="20261229163000 +0000" channel="BBCNews.uk">
+  <programme start="20261229150000 +0000" stop="20261229160000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
-  <programme start="20261229163000 +0000" stop="20261229170000 +0000" channel="BBCNews.uk">
-    <title lang="en">Talking Movies</title>
-    <sub-title lang="en">British Cinema Classics</sub-title>
-    <desc lang="en">Exploring five remarkable films that have each helped define British film history.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pnnh0n.jpg" />
+  <programme start="20261229160000 +0000" stop="20261229170000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261229170000 +0000" stop="20261229173000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
@@ -139,10 +89,9 @@
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261229183000 +0000" stop="20261229190000 +0000" channel="BBCNews.uk">
-    <title lang="en">Review</title>
-    <sub-title lang="en">2026: 2. The Royal Year</sub-title>
-    <desc lang="en">BBC News reflects on significant events for the royal family this year.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0ptqwrz.jpg" />
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261229190000 +0000" stop="20261229193000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
@@ -150,10 +99,9 @@
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261229193000 +0000" stop="20261229200000 +0000" channel="BBCNews.uk">
-    <title lang="en">Review</title>
-    <sub-title lang="en">2026: 3. The Year in Sport</sub-title>
-    <desc lang="en">BBC News looks at some of the year's biggest sporting moments.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0ptqwxt.jpg" />
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261229200000 +0000" stop="20261229203000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
@@ -161,10 +109,9 @@
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261229203000 +0000" stop="20261229210000 +0000" channel="BBCNews.uk">
-    <title lang="en">Scams &amp; Scandals</title>
-    <sub-title lang="en">Sunshine and Secrets: The Hidden Side of IVF</sub-title>
-    <desc lang="en">The story of what happens when the sperm or egg donor you choose isn't the one you get.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0n75hg5.jpg" />
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261229210000 +0000" stop="20261229213000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
@@ -182,10 +129,9 @@
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261229223000 +0000" stop="20261229230000 +0000" channel="BBCNews.uk">
-    <title lang="en">On the Front Line</title>
-    <sub-title lang="en">Exposed: The High Street Crime Crisis</sub-title>
-    <desc lang="en">From illegal cigarettes to cocaine - we go undercover on Britain's high streets.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0nfnj3j.jpg" />
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261229230000 +0000" stop="20261229233000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
