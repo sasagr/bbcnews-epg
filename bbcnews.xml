@@ -182,10 +182,9 @@
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261230223000 +0000" stop="20261230230000 +0000" channel="BBCNews.uk">
-    <title lang="en">Scams &amp; Scandals</title>
-    <sub-title lang="en">The Immigration Fraudsters</sub-title>
-    <desc lang="en">An investigation exposes legal advisers cheating the immigration system.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0ndbxs0.jpg" />
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
   </programme>
   <programme start="20261230230000 +0000" stop="20261230233000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
