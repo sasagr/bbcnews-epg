@@ -35,16 +35,10 @@
     <desc lang="en">Four astronauts. One historic mission. Venturing further from earth than ever before.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0ncmzcf.jpg" />
   </programme>
-  <programme start="20270101090000 +0000" stop="20270101093000 +0000" channel="BBCNews.uk">
+  <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="BBCNews.uk">
-    <title lang="en">The President's Path</title>
-    <sub-title lang="en">Trump's 2026, Ups and Downs: Part 2</sub-title>
-    <desc lang="en">A look back on the second half of 2026 as major global events unfolded.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0kl4r55.jpg" />
   </programme>
   <programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
@@ -57,16 +51,10 @@
     <desc lang="en">AI Decoded looks at the year's developments in artificial intelligence.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0l50q1s.jpg" />
   </programme>
-  <programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="BBCNews.uk">
+  <programme start="20270101110000 +0000" stop="20270101120000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0fj0528.jpg" />
-  </programme>
-  <programme start="20270101113000 +0000" stop="20270101120000 +0000" channel="BBCNews.uk">
-    <title lang="en">Talking Movies</title>
-    <sub-title lang="en">Review of 2026</sub-title>
-    <desc lang="en">This year's cinematic trends and how the industry has responded to the challenges of AI.</desc>
-    <icon src="https://ichef.bbci.co.uk/images/ic/1280x720/p0pvm857.jpg" />
   </programme>
   <programme start="20270101120000 +0000" stop="20270101123000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
